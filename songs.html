@@ -1,1 +1,309 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free Songs | DJ NetH</title>
+
+    <meta name="description" content="Listen and download free Sinhala remixes, nonstop mixes and DJ music by DJ NetH.">
+    <meta name="theme-color" content="#090414">
+
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- PAGE LOADER -->
+<div class="loader" id="loader">
+    <div class="loader-content">
+        <h2>DJ NetH</h2>
+        <p>Loading Music...</p>
+    </div>
+</div>
+
+
+<!-- NAVIGATION -->
+<header class="site-header">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            DJ <span>NetH</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="songs.html" class="active">Songs</a>
+            <a href="premium.html">Premium</a>
+            <a href="videos.html">Videos</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="booking.html">Booking</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+
+        <span class="section-tag">DJ NETH MUSIC COLLECTION</span>
+
+        <h1>FREE <span>SONGS</span></h1>
+
+        <p>
+            Discover the latest Sinhala remixes, nonstop mixes,
+            party hits and exclusive DJ music.
+        </p>
+
+        <a href="#songLibrary" class="btn btn-primary">
+            Explore Music
+        </a>
+
+    </div>
+</section>
+
+
+<!-- SONG LIBRARY -->
+<section class="section" id="songLibrary">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">LISTEN & DOWNLOAD</span>
+            <h2>Music <span>Library</span></h2>
+            <p>Enjoy your favourite music with DJ NetH.</p>
+        </div>
+
+
+        <!-- SEARCH -->
+        <div class="song-search-box">
+            <input
+                type="search"
+                id="songSearch"
+                placeholder="Search songs, artists..."
+                aria-label="Search songs"
+            >
+        </div>
+
+
+        <!-- CATEGORIES -->
+        <div class="category-filter" id="songCategories">
+
+            <button class="category-btn active" data-category="all">
+                All Songs
+            </button>
+
+            <button class="category-btn" data-category="Sinhala Remix">
+                Sinhala Remix
+            </button>
+
+            <button class="category-btn" data-category="Nonstop">
+                Nonstop
+            </button>
+
+            <button class="category-btn" data-category="Party Remix">
+                Party Remix
+            </button>
+
+        </div>
+
+
+        <!-- SONG COUNT -->
+        <div class="song-results-header">
+            <h3>Available Songs</h3>
+            <span id="songCount">Loading...</span>
+        </div>
+
+
+        <!-- SONG GRID -->
+        <div class="song-grid" id="songLibraryGrid">
+
+            <div class="empty-state">
+                <div class="empty-icon">🎵</div>
+                <h3>Loading Music...</h3>
+                <p>Please wait while we load the song collection.</p>
+            </div>
+
+        </div>
+
+
+        <!-- NO RESULTS -->
+        <div class="empty-state" id="noSongsFound" hidden>
+            <div class="empty-icon">🔍</div>
+            <h3>No Songs Found</h3>
+            <p>Try searching with another song name.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PREMIUM PROMOTION -->
+<section class="section">
+    <div class="container">
+
+        <div class="premium-banner">
+
+            <div class="premium-content">
+                <span class="section-tag">EXCLUSIVE COLLECTION</span>
+
+                <h2>Want More <span>Music?</span></h2>
+
+                <p>
+                    Discover exclusive premium DJ mixes
+                    and special music collections.
+                </p>
+
+                <a href="premium.html" class="btn btn-primary">
+                    Explore Premium
+                </a>
+            </div>
+
+            <div class="premium-icon">👑</div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- WHATSAPP COMMUNITY -->
+<section class="section">
+    <div class="container">
+
+        <div class="community-card">
+
+            <div class="community-icon">💬</div>
+
+            <h2>Join Our <span>WhatsApp Group</span></h2>
+
+            <p>
+                Stay connected with DJ NetH and get updates
+                about new music releases.
+            </p>
+
+            <a
+                href="https://chat.whatsapp.com/DlmB5A4SMNpK8CjT95EEz2?s=cl&p=a&iam=2"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary">
+                Join WhatsApp Group
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="container">
+
+        <div class="footer-brand">
+            <h2>DJ <span>NetH</span></h2>
+            <p>Remix - Lights - Sounds</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="songs.html">Songs</a>
+            <a href="premium.html">Premium</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © <span data-current-year>2026</span> DJ NetH.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP -->
+<a
+    href="https://wa.me/94765495574"
+    class="floating-whatsapp"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contact DJ NetH on WhatsApp">
+    ☎
+</a>
+
+
+<!-- STICKY MUSIC PLAYER -->
+<div class="sticky-player">
+
+    <div class="player-song-info">
+        <img
+            id="miniCover"
+            src="assets/covers/song-1.jpg"
+            alt="Song Cover"
+        >
+
+        <div>
+            <strong id="miniTitle">DJ NetH Music</strong>
+            <span id="miniArtist">Select a song</span>
+        </div>
+    </div>
+
+    <div class="player-controls">
+
+        <button id="miniPrevious" aria-label="Previous song">
+            ⏮
+        </button>
+
+        <button id="miniPlay" aria-label="Play or pause">
+            ▶
+        </button>
+
+        <button id="miniNext" aria-label="Next song">
+            ⏭
+        </button>
+
+    </div>
+
+    <div class="player-progress">
+        <span id="miniCurrentTime">0:00</span>
+
+        <input
+            type="range"
+            id="miniProgress"
+            min="0"
+            max="100"
+            value="0"
+            aria-label="Song progress"
+        >
+
+        <span id="miniDuration">0:00</span>
+    </div>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
+
