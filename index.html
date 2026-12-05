@@ -2,470 +2,898 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080510">
+<meta name="description" content="DJ NetH official website. Sinhala remixes, nonstop mixes, premium music, videos and DJ bookings.">
+<title>DJ NetH | Remix - Lights - Sounds</title>
 
-    <title>DJ NetH Official | Remix - Lights - Sounds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-    <meta name="description" content="Welcome to DJ NetH Official. Discover free remixes, premium songs, DJ videos, events and bookings in Sri Lanka.">
-
-    <meta name="keywords" content="DJ NetH, DJ Sri Lanka, Sinhala Remix, Party Mix, Mashup, DJ Music">
-
-    <meta name="author" content="DJ NetH">
-
-    <meta name="theme-color" content="#080611">
-
-    <meta property="og:title" content="DJ NetH Official">
-    <meta property="og:description" content="Remix - Lights - Sounds">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="assets/dj-neth-hero.png">
-
-    <link rel="icon" href="assets/logo.png">
-    <link rel="manifest" href="manifest.webmanifest">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+<style>
+:root {
+  --bg:#080510;
+  --panel:#120c20;
+  --panel2:#1b1230;
+  --purple:#a855f7;
+  --pink:#ec4899;
+  --blue:#38bdf8;
+  --text:#f8f5ff;
+  --muted:#aaa0b9;
+  --border:rgba(255,255,255,.1);
+  --gradient:linear-gradient(110deg,#a855f7,#ec4899,#38bdf8);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+button,input,textarea,select{font:inherit}
+button,a{cursor:pointer}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1150px,92%);margin:auto}
+.hidden{display:none!important}
+.muted{color:var(--muted)}
+.gradient-text{background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
+.section{padding:75px 0}
+.section-heading{text-align:center;margin-bottom:35px}
+.section-heading h2{font-size:clamp(28px,5vw,42px);margin:8px 0}
+.tag{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.btn{border:0;border-radius:12px;padding:12px 19px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.btn-primary{background:var(--gradient);color:white}
+.btn-secondary{background:#ffffff12;border:1px solid var(--border);color:white}
+.btn-danger{background:#ef4444;color:white}
+.btn-small{padding:8px 12px;font-size:12px}
+.site-header{position:sticky;top:0;z-index:50;background:#080510eF;backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+.navbar{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:25px;font-weight:900;letter-spacing:-1px}
+.logo span{color:var(--pink)}
+.nav-links{display:flex;align-items:center;gap:20px}
+.nav-links a{font-size:13px;font-weight:700;color:#d8cfe4}
+.nav-links a:hover,.nav-links a.active{color:var(--blue)}
+.menu-btn{display:none;background:none;border:0;color:white;font-size:26px}
+.hero{min-height:590px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 30%,#7025a655,transparent 42%),radial-gradient(ellipse at 20% 80%,#ec489933,transparent 40%)}
+.hero:after{content:"";position:absolute;width:400px;height:400px;border-radius:50%;right:5%;top:15%;background:linear-gradient(135deg,#a855f755,#ec489944);filter:blur(85px);pointer-events:none}
+.hero-content{position:relative;z-index:2;max-width:720px;padding:90px 0}
+.hero h1{font-size:clamp(45px,9vw,90px);line-height:1.02;font-weight:900;letter-spacing:-4px;margin:18px 0}
+.hero p{max-width:580px;color:#c3b9d0;font-size:17px;margin-bottom:25px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-label{display:inline-block;padding:8px 13px;border:1px solid #a855f766;background:#a855f71a;border-radius:30px;color:#e9c8ff;font-size:12px;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:45px;max-width:500px}
+.stat{border-left:2px solid var(--purple);padding-left:14px}
+.stat strong{font-size:23px;display:block}
+.stat span{font-size:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:linear-gradient(145deg,#1a1129,#100b19);border:1px solid var(--border);border-radius:18px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#a855f788}
+.card-image{aspect-ratio:1/1;background:linear-gradient(135deg,#32115b,#111827);position:relative;overflow:hidden}
+.card-image img{width:100%;height:100%;object-fit:cover}
+.card-body{padding:17px}
+.card-body h3{font-size:16px;margin:5px 0}
+.card-body p{font-size:12px;color:var(--muted);margin-bottom:13px}
+.card-actions{display:flex;gap:8px;flex-wrap:wrap}
+.card-actions .btn{flex:1}
+.searchbar{width:100%;padding:14px 16px;border:1px solid var(--border);border-radius:12px;background:#120c20;color:white;outline:none;margin-bottom:18px}
+.searchbar:focus,input:focus,textarea:focus,select:focus{border-color:var(--purple)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:25px}
+.filter-btn{padding:9px 14px;border-radius:30px;border:1px solid var(--border);background:#ffffff09;color:#ddd;font-size:12px;font-weight:700}
+.filter-btn.active{background:var(--gradient);border:0;color:white}
+.premium-banner,.community{padding:35px;border-radius:22px;background:radial-gradient(circle at 90% 20%,#a855f744,transparent 40%),linear-gradient(120deg,#24113c,#11101d);border:1px solid #a855f755}
+.premium-banner h2,.community h2{font-size:clamp(25px,4vw,38px);margin:8px 0}
+.premium-banner p,.community p{color:var(--muted);margin-bottom:18px}
+.badge{display:inline-block;background:#a855f722;color:#e9c8ff;border:1px solid #a855f755;border-radius:30px;padding:5px 9px;font-size:10px;font-weight:900}
+.page{display:none;min-height:70vh;padding:55px 0 110px}
+.page.active{display:block}
+.page-title{text-align:center;margin-bottom:35px}
+.page-title h1{font-size:clamp(32px,6vw,54px);font-weight:900}
+.page-title p{color:var(--muted);margin-top:8px}
+.video-frame{aspect-ratio:16/9;background:#000}
+.video-frame iframe{width:100%;height:100%;border:0}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery-grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;border:1px solid var(--border)}
+.form{max-width:650px;margin:auto;background:var(--panel);padding:25px;border:1px solid var(--border);border-radius:18px}
+.form label{display:block;font-size:12px;font-weight:700;margin:13px 0 6px}
+.form input,.form textarea,.form select{width:100%;padding:12px;border:1px solid var(--border);border-radius:10px;background:#090611;color:white;outline:none}
+.form textarea{min-height:110px;resize:vertical}
+.form .btn{width:100%;margin-top:18px}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.info-box{background:var(--panel);border:1px solid var(--border);padding:22px;border-radius:16px;text-align:center}
+.info-box .emoji{font-size:30px}
+.info-box h3{margin:10px 0 5px}
+.info-box p{color:var(--muted);font-size:13px}
+.admin-box{max-width:850px;margin:auto;background:var(--panel);border:1px solid var(--border);padding:24px;border-radius:18px}
+.admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.admin-list{display:grid;gap:10px;margin-top:20px}
+.admin-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px;background:#ffffff08;border-radius:10px}
+.admin-item small{color:var(--muted)}
+.footer{padding:45px 0 100px;border-top:1px solid var(--border);background:#07040d;text-align:center}
+.footer .logo{margin-bottom:8px}
+.footer p{color:var(--muted);font-size:12px;margin-top:12px}
+.footer-links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:13px;color:#c9bfd5}
+.float-buttons{position:fixed;right:17px;bottom:95px;z-index:40;display:grid;gap:10px}
+.float-buttons a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:21px;box-shadow:0 5px 25px #0008}
+.float-wa{background:#16a34a}.float-group{background:#7c3aed}
+.player{position:fixed;bottom:0;left:0;width:100%;z-index:60;background:#100b1cf5;backdrop-filter:blur(20px);border-top:1px solid #a855f755;padding:10px 3%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:15px}
+.player-info{display:flex;align-items:center;gap:10px;min-width:0}
+.player-info img{width:45px;height:45px;object-fit:cover;border-radius:8px;background:#26133b}
+.player-info strong,.player-info small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:180px}
+.player-info small{color:var(--muted);font-size:11px}
+.player-controls{display:flex;align-items:center;gap:13px}
+.player-controls button{border:0;background:none;color:white;font-size:20px}
+.player-controls .play{width:39px;height:39px;border-radius:50%;background:var(--gradient);font-size:16px}
+.player-right{display:flex;align-items:center;gap:8px;justify-content:flex-end}
+.player-right input{width:min(180px,100%);accent-color:var(--pink)}
+.player-time{font-size:10px;color:var(--muted);min-width:32px}
+.notice{padding:13px;border-radius:10px;background:#a855f71a;border:1px solid #a855f744;color:#e9d5ff;font-size:12px;margin:15px 0}
+.empty{text-align:center;padding:40px;color:var(--muted);grid-column:1/-1}
+.modal{position:fixed;inset:0;background:#000b;z-index:100;display:none;place-items:center;padding:20px}
+.modal.show{display:grid}
+.modal-box{width:min(450px,100%);background:#160e24;border:1px solid var(--border);border-radius:18px;padding:25px}
+.modal-box h2{margin-bottom:12px}
+.modal-box input{width:100%;padding:12px;background:#090611;color:white;border:1px solid var(--border);border-radius:9px;margin:8px 0}
+@media(max-width:850px){
+ .nav-links{display:none;position:absolute;top:72px;left:0;width:100%;padding:20px;background:#100b1c;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--border)}
+ .nav-links.open{display:flex}
+ .menu-btn{display:block}
+ .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+ .hero{min-height:520px}
+ .hero h1{letter-spacing:-2px}
+ .section{padding:55px 0}
+ .grid,.gallery-grid,.info-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .card-body{padding:12px}
+ .card-body h3{font-size:14px}
+ .card-actions{display:grid}
+ .player{grid-template-columns:1fr auto;padding:8px 12px;gap:8px}
+ .player-right{grid-column:1/-1;justify-content:center}
+ .player-info img{width:38px;height:38px}
+ .player-info strong{max-width:140px;font-size:12px}
+ .player-controls{gap:9px}
+ .player-controls button{font-size:17px}
+ .player-controls .play{width:34px;height:34px}
+ .premium-banner,.community{padding:22px}
+}
+</style>
 </head>
 
 <body>
 
-<!-- LOADING SCREEN -->
-<div id="loader">
-    <div class="loader-logo">DJ <span>NetH</span></div>
-    <div class="loader-bar"></div>
-    <p>REMIX - LIGHTS - SOUNDS</p>
-</div>
-
-<!-- NAVIGATION -->
-<header class="main-header">
-    <div class="container nav-container">
-
-        <a href="index.html" class="brand">
-            <div class="brand-icon">♫</div>
-            <div>
-                <h2>DJ <span>NetH</span></h2>
-                <small>REMIX - LIGHTS - SOUNDS</small>
-            </div>
-        </a>
-
-        <button class="menu-toggle" id="menuToggle">
-            ☰
-        </button>
-
-        <nav class="navigation" id="navigation">
-            <a href="index.html" class="active">Home</a>
-            <a href="songs.html">Songs</a>
-            <a href="premium.html">Premium</a>
-            <a href="videos.html">Videos</a>
-            <a href="gallery.html">Gallery</a>
-            <a href="booking.html">Booking</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-
-    </div>
+<header class="site-header">
+ <div class="container navbar">
+  <a href="#" class="logo" onclick="showPage('home');return false">DJ <span>NetH</span></a>
+  <nav class="nav-links" id="navLinks">
+   <a href="#home" data-page="home" class="active">Home</a>
+   <a href="#songs" data-page="songs">Songs</a>
+   <a href="#premium" data-page="premium">Premium</a>
+   <a href="#videos" data-page="videos">Videos</a>
+   <a href="#gallery" data-page="gallery">Gallery</a>
+   <a href="#booking" data-page="booking">Booking</a>
+   <a href="#about" data-page="about">About</a>
+   <a href="#contact" data-page="contact">Contact</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+ </div>
 </header>
 
 <main>
 
-<!-- WHATSAPP GROUP -->
-<section class="whatsapp-banner container">
+<!-- HOME -->
+<section class="page active" id="home">
+ <div class="hero">
+  <div class="container hero-content">
+   <span class="hero-label">🎧 OFFICIAL DJ NETH WEBSITE</span>
+   <h1>FEEL THE<br><span class="gradient-text">MUSIC.</span></h1>
+   <p>Welcome to DJ NetH. Discover Sinhala remixes, nonstop mixes, exclusive music and unforgettable DJ entertainment.</p>
+   <div class="hero-actions">
+    <button class="btn btn-primary" onclick="showPage('songs')">♫ Explore Songs</button>
+    <button class="btn btn-secondary" onclick="showPage('booking')">Book DJ NetH</button>
+   </div>
+   <div class="stats">
+    <div class="stat"><strong>Music</strong><span>Free Collection</span></div>
+    <div class="stat"><strong>Premium</strong><span>Exclusive Mixes</span></div>
+    <div class="stat"><strong>24/7</strong><span>Online Access</span></div>
+   </div>
+  </div>
+ </div>
 
-    <div class="whatsapp-content">
-        <div class="whatsapp-icon">✆</div>
+ <section class="section">
+  <div class="container">
+   <div class="section-heading"><span class="tag">DISCOVER MUSIC</span><h2>Explore <span class="gradient-text">Collections</span></h2><p class="muted">Find the music you love.</p></div>
+   <div class="grid">
+    <article class="card"><div class="card-image"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=700" alt="DJ music"></div><div class="card-body"><h3>Free Songs</h3><p>Listen to free music collections.</p><button class="btn btn-primary" onclick="showPage('songs')">Explore</button></div></article>
+    <article class="card"><div class="card-image"><img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=700" alt="Concert"></div><div class="card-body"><h3>Premium Music</h3><p>Exclusive DJ NetH collections.</p><button class="btn btn-primary" onclick="showPage('premium')">Explore</button></div></article>
+    <article class="card"><div class="card-image"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700" alt="Event"></div><div class="card-body"><h3>Videos</h3><p>Watch music videos and DJ mixes.</p><button class="btn btn-primary" onclick="showPage('videos')">Watch</button></div></article>
+   </div>
+  </div>
+ </section>
 
-        <div>
-            <h3>DJ NetH Official WhatsApp Group</h3>
-            <p>New Songs • Updates • Exclusive Releases</p>
-        </div>
-    </div>
+ <section class="section"><div class="container"><div class="premium-banner"><span class="tag">EXCLUSIVE COLLECTION</span><h2>Take Your Music Experience <span class="gradient-text">To The Next Level</span></h2><p>Explore premium mixes and special collections from DJ NetH.</p><button class="btn btn-primary" onclick="showPage('premium')">Explore Premium →</button></div></div></section>
 
-    <a href="https://chat.whatsapp.com/DlmB5A4SMNpK8CjT95EEz2?s=cl&p=a&iam=2"
-       target="_blank"
-       rel="noopener"
-       class="btn btn-green">
-        JOIN GROUP ↗
-    </a>
-
+ <section class="section"><div class="container community"><span class="tag">JOIN OUR COMMUNITY</span><h2>Stay Connected With <span class="gradient-text">DJ NetH</span></h2><p>Join our official WhatsApp group for updates and new releases.</p><a class="btn btn-primary" href="https://chat.whatsapp.com/DlmB5A4SMNpK8CjT95EEz2?s=cl&p=a&iam=2" target="_blank" rel="noopener">Join WhatsApp Group</a></div></section>
 </section>
 
-<!-- HERO SECTION -->
-<section class="hero-section container">
-
-    <div class="hero-content">
-
-        <div class="hero-label">
-            ✦ OFFICIAL DJ WEBSITE
-        </div>
-
-        <h1>
-            FEEL THE <span>BEAT.</span><br>
-            LIVE THE <span>PARTY.</span>
-        </h1>
-
-        <p>
-            Welcome to DJ NetH Official.
-
-            Discover amazing remixes, Sinhala mashups,
-            party mixes and exclusive DJ releases.
-
-            Experience the perfect combination of
-            Remix - Lights - Sounds.
-        </p>
-
-        <div class="hero-buttons">
-
-            <a href="songs.html" class="btn btn-primary">
-                ♫ EXPLORE SONGS
-            </a>
-
-            <a href="booking.html" class="btn btn-outline">
-                BOOK DJ ↗
-            </a>
-
-        </div>
-
-        <div class="hero-features">
-            <span>✦ FREE MUSIC</span>
-            <span>✦ PREMIUM TRACKS</span>
-            <span>✦ DJ EVENTS</span>
-        </div>
-
-    </div>
-
-    <div class="hero-image">
-
-        <img
-            src="assets/dj-neth-hero.png"
-            alt="DJ NetH Official DJ Stage"
-        >
-
-        <div class="hero-image-glow"></div>
-
-    </div>
-
+<!-- SONGS -->
+<section class="page" id="songs">
+ <div class="container">
+  <div class="page-title"><span class="tag">LISTEN & DOWNLOAD</span><h1>FREE <span class="gradient-text">SONGS</span></h1><p>Explore the DJ NetH free music collection.</p></div>
+  <input class="searchbar" id="songSearch" placeholder="Search songs or artists...">
+  <div class="filters" id="songFilters">
+   <button class="filter-btn active" data-category="All">All Songs</button>
+   <button class="filter-btn" data-category="Sinhala Remix">Sinhala Remix</button>
+   <button class="filter-btn" data-category="Nonstop">Nonstop</button>
+   <button class="filter-btn" data-category="Party Remix">Party Remix</button>
+  </div>
+  <div class="grid" id="songGrid"></div>
+ </div>
 </section>
 
-<!-- MUSIC CATEGORIES -->
-<section class="categories-section container">
-
-    <div class="section-heading">
-        <div>
-            <span class="section-label">EXPLORE MUSIC</span>
-            <h2>ENTER THE <span>WORLD OF MUSIC</span></h2>
-        </div>
-    </div>
-
-    <div class="category-grid">
-
-        <a href="songs.html" class="category-card">
-            <div class="category-icon">♫</div>
-            <h3>FREE SONGS</h3>
-            <p>Listen and download</p>
-        </a>
-
-        <a href="premium.html" class="category-card">
-            <div class="category-icon">♛</div>
-            <h3>PREMIUM SONGS</h3>
-            <p>Exclusive releases</p>
-        </a>
-
-        <a href="videos.html" class="category-card">
-            <div class="category-icon">▶</div>
-            <h3>VIDEOS</h3>
-            <p>Watch DJ videos</p>
-        </a>
-
-        <a href="gallery.html" class="category-card">
-            <div class="category-icon">▣</div>
-            <h3>GALLERY</h3>
-            <p>Party moments</p>
-        </a>
-
-    </div>
-
+<!-- PREMIUM -->
+<section class="page" id="premium">
+ <div class="container">
+  <div class="page-title"><span class="tag">EXCLUSIVE COLLECTION</span><h1>PREMIUM <span class="gradient-text">MUSIC</span></h1><p>Preview premium music and contact DJ NetH to purchase.</p></div>
+  <div class="notice">Premium previews are limited to 30 seconds. Purchase requests are sent directly to WhatsApp.</div>
+  <div class="grid" id="premiumGrid"></div>
+ </div>
 </section>
 
-<!-- LATEST SONGS -->
-<section class="latest-section container">
-
-    <div class="section-heading">
-
-        <div>
-            <span class="section-label">FRESH RELEASES</span>
-            <h2>LATEST <span>SONGS</span></h2>
-        </div>
-
-        <a href="songs.html" class="view-all">
-            VIEW ALL ↗
-        </a>
-
-    </div>
-
-    <div class="song-grid" id="latestSongs">
-
-        <div class="empty-message">
-            New DJ NetH releases coming soon.
-        </div>
-
-    </div>
-
+<!-- VIDEOS -->
+<section class="page" id="videos">
+ <div class="container">
+  <div class="page-title"><span class="tag">WATCH & ENJOY</span><h1>MUSIC <span class="gradient-text">VIDEOS</span></h1><p>Watch DJ NetH videos and mixes.</p></div>
+  <input class="searchbar" id="videoSearch" placeholder="Search videos...">
+  <div class="grid" id="videoGrid"></div>
+  <div class="notice">Admin can add YouTube video links through the Admin Panel. Use the YouTube video URL or video ID.</div>
+ </div>
 </section>
 
-<!-- PREMIUM PROMOTION -->
-<section class="premium-banner container">
-
-    <div>
-        <span class="section-label">EXCLUSIVE MUSIC</span>
-
-        <h2>UNLOCK THE <span>PREMIUM SOUND</span></h2>
-
-        <p>
-            Discover exclusive DJ NetH tracks.
-            Preview songs and purchase your favourites.
-        </p>
-
-        <a href="premium.html" class="btn btn-primary">
-            EXPLORE PREMIUM ↗
-        </a>
-    </div>
-
-    <div class="premium-symbol">♛</div>
-
+<!-- GALLERY -->
+<section class="page" id="gallery">
+ <div class="container">
+  <div class="page-title"><span class="tag">VISUAL COLLECTION</span><h1>PHOTO <span class="gradient-text">GALLERY</span></h1><p>DJ NetH moments and music memories.</p></div>
+  <div class="gallery-grid" id="galleryGrid"></div>
+ </div>
 </section>
 
-<!-- UPCOMING EVENTS -->
-<section class="events-section container">
-
-    <div class="section-heading">
-        <div>
-            <span class="section-label">LIVE EXPERIENCES</span>
-            <h2>UPCOMING <span>EVENTS</span></h2>
-        </div>
-    </div>
-
-    <div id="upcomingEvents" class="event-grid">
-
-        <div class="event-card">
-            <div class="event-date">
-                <strong>25</strong>
-                <span>DEC 2026</span>
-            </div>
-
-            <div>
-                <h3>DJ Night Party 2026</h3>
-                <p>Colombo, Sri Lanka</p>
-                <span>8.00 PM</span>
-            </div>
-        </div>
-
-    </div>
-
+<!-- BOOKING -->
+<section class="page" id="booking">
+ <div class="container">
+  <div class="page-title"><span class="tag">EVENT BOOKINGS</span><h1>BOOK <span class="gradient-text">DJ NETH</span></h1><p>Make your event unforgettable.</p></div>
+  <form class="form" id="bookingForm">
+   <label>Your Name</label><input name="name" required placeholder="Enter your name">
+   <label>Phone Number</label><input name="phone" required placeholder="Your contact number">
+   <label>Event Location</label><input name="location" required placeholder="Event location">
+   <label>Event Type</label><select name="event"><option>Wedding</option><option>Birthday Party</option><option>Private Party</option><option>Corporate Event</option><option>Other</option></select>
+   <label>Event Date</label><input name="date" type="date" required>
+   <label>Additional Details</label><textarea name="message" placeholder="Tell us about your event..."></textarea>
+   <button class="btn btn-primary" type="submit">Send Booking Request via WhatsApp</button>
+  </form>
+ </div>
 </section>
 
-<!-- BOOKING CTA -->
-<section class="booking-cta container">
-
-    <span class="section-label">MAKE YOUR EVENT SPECIAL</span>
-
-    <h2>READY TO <span>PARTY?</span></h2>
-
-    <p>
-        Bring professional DJ entertainment
-        and unforgettable music experiences to your event.
-    </p>
-
-    <a href="booking.html" class="btn btn-primary">
-        BOOK DJ NETH NOW ↗
-    </a>
-
-</section>
-
-<!-- ABOUT PREVIEW -->
-<section class="about-preview container">
-
-    <span class="section-label">MEET THE ARTIST</span>
-
-    <h2>ABOUT <span>DJ NETH</span></h2>
-
-    <p>
-        DJ NetH is an independent DJ brand dedicated
-        to bringing music, remixes, lights and sounds
-        together for unforgettable experiences.
-
-        Explore the latest releases and join the
-        DJ NetH music community.
-    </p>
-
-    <a href="about.html" class="text-link">
-        MORE ABOUT DJ NETH ↗
-    </a>
-
-</section>
-
-<!-- FAN REQUEST -->
-<section class="fan-request container">
-
-    <div>
-        <span class="section-label">YOUR MUSIC. YOUR CHOICE.</span>
-
-        <h2>REQUEST YOUR <span>FAVOURITE SONG</span></h2>
-
-        <p>
-            Have a remix request?
-            Send your favourite song request to DJ NetH.
-        </p>
-    </div>
-
-    <form id="songRequestForm">
-
-        <input
-            type="text"
-            id="requestName"
-            placeholder="Your Name"
-        >
-
-        <input
-            type="text"
-            id="requestSong"
-            placeholder="Song Name / Artist"
-            required
-        >
-
-        <button type="submit" class="btn btn-primary">
-            SEND REQUEST ↗
-        </button>
-
-    </form>
-
+<!-- ABOUT -->
+<section class="page" id="about">
+ <div class="container">
+  <div class="page-title"><span class="tag">ABOUT THE BRAND</span><h1>ABOUT <span class="gradient-text">DJ NETH</span></h1><p>Remix - Lights - Sounds</p></div>
+  <div class="community">
+   <h2>Welcome to <span class="gradient-text">DJ NetH</span></h2>
+   <p>DJ NetH is a music and entertainment brand bringing together remixes, nonstop mixes, party sounds and exclusive music collections. This website is the online home for music lovers and fans.</p>
+   <p>Explore the music library, watch videos, discover premium collections and contact us for event bookings.</p>
+   <br><button class="btn btn-primary" onclick="showPage('contact')">Contact DJ NetH</button>
+  </div>
+ </div>
 </section>
 
 <!-- CONTACT -->
-<section class="contact-preview container">
+<section class="page" id="contact">
+ <div class="container">
+  <div class="page-title"><span class="tag">GET IN TOUCH</span><h1>CONTACT <span class="gradient-text">US</span></h1><p>Let's connect with DJ NetH.</p></div>
+  <div class="info-grid">
+   <div class="info-box"><div class="emoji">📱</div><h3>WhatsApp</h3><p>076 549 5574</p><a class="btn btn-primary btn-small" href="https://wa.me/94765495574" target="_blank" rel="noopener">Message</a></div>
+   <div class="info-box"><div class="emoji">✉️</div><h3>Email</h3><p>deejneth@gmail.com</p><a class="btn btn-secondary btn-small" href="mailto:deejneth@gmail.com">Email Us</a></div>
+   <div class="info-box"><div class="emoji">💬</div><h3>Community</h3><p>Join our WhatsApp Group</p><a class="btn btn-primary btn-small" href="https://chat.whatsapp.com/DlmB5A4SMNpK8CjT95EEz2?s=cl&p=a&iam=2" target="_blank" rel="noopener">Join Group</a></div>
+  </div>
+ </div>
+</section>
 
-    <span class="section-label">GET IN TOUCH</span>
+<!-- LOGIN -->
+<section class="page" id="login">
+ <div class="container">
+  <div class="page-title"><span class="tag">OWNER ACCESS</span><h1>ADMIN <span class="gradient-text">LOGIN</span></h1><p>Website management interface.</p></div>
+  <form class="form" id="loginForm">
+   <label>Username</label><input id="adminUser" required autocomplete="username" placeholder="Username">
+   <label>Password</label><input id="adminPass" type="password" required autocomplete="current-password" placeholder="Password">
+   <button class="btn btn-primary" type="submit">Login</button>
+   <p class="muted" style="font-size:12px;margin-top:12px">Demo login: admin / change-this-password</p>
+   <div class="notice">This static demo login is not secure. Do not use it to protect real private data.</div>
+  </form>
+ </div>
+</section>
 
-    <h2>CONNECT WITH <span>DJ NETH</span></h2>
+<!-- ADMIN -->
+<section class="page" id="admin">
+ <div class="container">
+  <div class="page-title"><span class="tag">WEBSITE CONTROL</span><h1>ADMIN <span class="gradient-text">DASHBOARD</span></h1><p>Manage content saved in this browser.</p></div>
+  <div class="admin-box">
+   <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center">
+    <h2>Welcome, DJ NetH</h2><button class="btn btn-secondary btn-small" id="logoutBtn">Logout</button>
+   </div>
+   <div class="notice">Changes made here are saved only in this browser. They do not automatically appear on other visitors' devices. For shared uploads and secure login, a backend/database is required.</div>
+   <div class="admin-tabs">
+    <button class="btn btn-secondary btn-small" onclick="adminTab('addSong')">Add Free Song</button>
+    <button class="btn btn-secondary btn-small" onclick="adminTab('addPremium')">Add Premium</button>
+    <button class="btn btn-secondary btn-small" onclick="adminTab('addVideo')">Add Video</button>
+    <button class="btn btn-secondary btn-small" onclick="adminTab('addGallery')">Add Gallery Image</button>
+    <button class="btn btn-secondary btn-small" onclick="adminTab('manage')">Manage Items</button>
+   </div>
 
-    <div class="contact-buttons">
+   <div id="addSong" class="admin-tab">
+    <h3>Add Free Song</h3>
+    <form class="form" id="addSongForm">
+     <label>Song Title</label><input name="title" required>
+     <label>Artist</label><input name="artist" value="DJ NetH">
+     <label>Category</label><select name="category"><option>Sinhala Remix</option><option>Nonstop</option><option>Party Remix</option></select>
+     <label>Audio URL (MP3)</label><input name="file" required placeholder="https://.../song.mp3">
+     <label>Cover Image URL</label><input name="cover" placeholder="https://.../cover.jpg">
+     <button class="btn btn-primary">Save Song</button>
+    </form>
+   </div>
 
-        <a href="https://wa.me/94765495574"
-           target="_blank"
-           rel="noopener"
-           class="btn btn-green">
-            CHAT ON WHATSAPP
-        </a>
+   <div id="addPremium" class="admin-tab hidden">
+    <h3>Add Premium Music</h3>
+    <form class="form" id="addPremiumForm">
+     <label>Title</label><input name="title" required>
+     <label>Price (display text)</label><input name="price" placeholder="Contact for Price">
+     <label>Preview Audio URL</label><input name="preview" required placeholder="https://.../preview.mp3">
+     <label>Cover Image URL</label><input name="cover" placeholder="https://.../cover.jpg">
+     <button class="btn btn-primary">Save Premium Item</button>
+    </form>
+   </div>
 
-        <a href="https://chat.whatsapp.com/DlmB5A4SMNpK8CjT95EEz2?s=cl&p=a&iam=2"
-           target="_blank"
-           rel="noopener"
-           class="btn btn-outline">
-            JOIN WHATSAPP GROUP
-        </a>
+   <div id="addVideo" class="admin-tab hidden">
+    <h3>Add YouTube Video</h3>
+    <form class="form" id="addVideoForm">
+     <label>Video Title</label><input name="title" required>
+     <label>YouTube URL or Video ID</label><input name="url" required placeholder="https://www.youtube.com/watch?v=...">
+     <button class="btn btn-primary">Save Video</button>
+    </form>
+   </div>
 
-        <a href="mailto:deejneth@gmail.com"
-           class="btn btn-outline">
-            SEND EMAIL
-        </a>
+   <div id="addGallery" class="admin-tab hidden">
+    <h3>Add Gallery Image</h3>
+    <form class="form" id="addGalleryForm">
+     <label>Image URL</label><input name="url" required placeholder="https://.../image.jpg">
+     <label>Image Description</label><input name="title" placeholder="DJ NetH">
+     <button class="btn btn-primary">Save Image</button>
+    </form>
+   </div>
 
-    </div>
-
+   <div id="manage" class="admin-tab hidden">
+    <h3>Manage Website Items</h3>
+    <div id="adminItems" class="admin-list"></div>
+    <button class="btn btn-secondary" style="margin-top:15px" onclick="exportData()">Export Website Data</button>
+    <label class="btn btn-secondary" style="margin-top:10px">Import Website Data<input type="file" id="importData" accept=".json,application/json" hidden></label>
+   </div>
+  </div>
+ </div>
 </section>
 
 </main>
 
-<!-- FOOTER -->
-<footer class="main-footer">
-
-    <div class="container footer-content">
-
-        <div class="footer-brand">
-            <h2>DJ <span>NetH</span></h2>
-            <p>REMIX - LIGHTS - SOUNDS</p>
-        </div>
-
-        <div class="footer-links">
-
-            <a href="index.html">Home</a>
-            <a href="songs.html">Songs</a>
-            <a href="premium.html">Premium</a>
-            <a href="videos.html">Videos</a>
-            <a href="booking.html">Booking</a>
-            <a href="contact.html">Contact</a>
-
-        </div>
-
-        <div class="footer-contact">
-
-            <a href="mailto:deejneth@gmail.com">
-                deejneth@gmail.com
-            </a>
-
-            <a href="https://wa.me/94765495574">
-                WhatsApp: 076 549 5574
-            </a>
-
-            <a href="https://chat.whatsapp.com/DlmB5A4SMNpK8CjT95EEz2?s=cl&p=a&iam=2">
-                Join Official Group
-            </a>
-
-        </div>
-
-    </div>
-
-    <div class="copyright">
-        © 2026 DJ NetH. All Rights Reserved.
-        <br>
-        Remix - Lights - Sounds.
-    </div>
-
+<footer class="footer">
+ <div class="container">
+  <a class="logo" href="#" onclick="showPage('home');return false">DJ <span>NetH</span></a>
+  <p>Remix - Lights - Sounds</p>
+  <div class="footer-links">
+   <a href="#home" onclick="showPage('home')">Home</a>
+   <a href="#songs" onclick="showPage('songs')">Songs</a>
+   <a href="#premium" onclick="showPage('premium')">Premium</a>
+   <a href="#booking" onclick="showPage('booking')">Booking</a>
+   <a href="#contact" onclick="showPage('contact')">Contact</a>
+   <a href="#login" onclick="showPage('login')">Admin</a>
+  </div>
+  <p>© <span id="year"></span> DJ NetH. All Rights Reserved.</p>
+ </div>
 </footer>
 
-<!-- FLOATING WHATSAPP -->
-<a href="https://wa.me/94765495574"
-   class="floating-whatsapp"
-   target="_blank"
-   rel="noopener"
-   aria-label="Chat on WhatsApp">
-    ☎
-</a>
-
-<!-- FLOATING GROUP -->
-<a href="https://chat.whatsapp.com/DlmB5A4SMNpK8CjT95EEz2?s=cl&p=a&iam=2"
-   class="floating-group"
-   target="_blank"
-   rel="noopener"
-   aria-label="Join WhatsApp Group">
-    ♟
-</a>
-
-<!-- STICKY MUSIC PLAYER -->
-<div id="stickyPlayer" class="sticky-player">
-
-    <div class="mini-song-info">
-        <div class="mini-song-cover">♫</div>
-
-        <div>
-            <strong id="miniSongTitle">DJ NetH Official</strong>
-            <small id="miniSongArtist">Ready to play</small>
-        </div>
-    </div>
-
-    <div class="mini-controls">
-        <button id="miniPrevious" aria-label="Previous">|◀</button>
-        <button id="miniPlay" aria-label="Play/Pause">▶</button>
-        <button id="miniNext" aria-label="Next">▶|</button>
-    </div>
-
+<div class="float-buttons">
+ <a class="float-wa" href="https://wa.me/94765495574" target="_blank" rel="noopener" aria-label="WhatsApp">☎</a>
+ <a class="float-group" href="https://chat.whatsapp.com/DlmB5A4SMNpK8CjT95EEz2?s=cl&p=a&iam=2" target="_blank" rel="noopener" aria-label="WhatsApp Group">✉</a>
 </div>
 
-<!-- SCRIPTS -->
-<script src="script.js"></script>
+<!-- MUSIC PLAYER -->
+<div class="player">
+ <div class="player-info">
+  <img id="playerCover" src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=200" alt="Cover">
+  <div><strong id="playerTitle">DJ NetH Music</strong><small id="playerArtist">Select a song</small></div>
+ </div>
+ <div class="player-controls">
+  <button id="shuffleBtn" title="Shuffle">🔀</button>
+  <button id="prevBtn" title="Previous">⏮</button>
+  <button class="play" id="playBtn" title="Play">▶</button>
+  <button id="nextBtn" title="Next">⏭</button>
+  <button id="repeatBtn" title="Repeat">🔁</button>
+ </div>
+ <div class="player-right">
+  <span class="player-time" id="currentTime">0:00</span>
+  <input type="range" id="progress" min="0" max="100" value="0" aria-label="Progress">
+  <span class="player-time" id="duration">0:00</span>
+  <input type="range" id="volume" min="0" max="1" step=".01" value=".8" aria-label="Volume">
+ </div>
+</div>
+
+<audio id="audio"></audio>
+
+<script>
+"use strict";
+
+/* DJ NETH WEBSITE CONFIG */
+const CONFIG = {
+  whatsapp: "94765495574",
+  email: "deejneth@gmail.com",
+  adminUsername: "admin",
+  adminPassword: "change-this-password"
+};
+
+/* STORAGE */
+const STORE_KEY = "djNethSingleSiteDataV1";
+const defaultData = {
+  songs: [],
+  premium: [],
+  videos: [],
+  gallery: []
+};
+
+function loadData() {
+  try {
+    return {...defaultData, ...JSON.parse(localStorage.getItem(STORE_KEY) || "{}")};
+  } catch {
+    return {...defaultData};
+  }
+}
+let data = loadData();
+
+function saveData() {
+  localStorage.setItem(STORE_KEY, JSON.stringify(data));
+}
+
+/* NAVIGATION */
+function showPage(page) {
+  const allowed = ["home","songs","premium","videos","gallery","booking","about","contact","login","admin"];
+  if (!allowed.includes(page)) page = "home";
+
+  document.querySelectorAll(".page").forEach(el => el.classList.remove("active"));
+  document.getElementById(page).classList.add("active");
+
+  document.querySelectorAll(".nav-links a").forEach(link => {
+    link.classList.toggle("active", link.dataset.page === page);
+  });
+
+  document.getElementById("navLinks").classList.remove("open");
+  history.replaceState(null, "", "#" + page);
+  window.scrollTo({top:0,behavior:"smooth"});
+
+  if (page === "admin" && sessionStorage.getItem("djNethAdmin") !== "yes") {
+    showPage("login");
+    return;
+  }
+}
+
+document.querySelectorAll("[data-page]").forEach(link => {
+  link.addEventListener("click", e => {
+    e.preventDefault();
+    showPage(link.dataset.page);
+  });
+});
+
+document.getElementById("menuBtn").addEventListener("click", () => {
+  document.getElementById("navLinks").classList.toggle("open");
+});
+
+window.addEventListener("hashchange", () => {
+  const page = location.hash.slice(1) || "home";
+  if (document.getElementById(page)) showPage(page);
+});
+
+/* HELPERS */
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  })[char]);
+}
+function safeURL(value) {
+  try {
+    const url = new URL(value, location.href);
+    return ["http:","https:"].includes(url.protocol) ? url.href : "";
+  } catch {
+    return "";
+  }
+}
+function formatTime(seconds) {
+  if (!Number.isFinite(seconds)) return "0:00";
+  return Math.floor(seconds/60) + ":" + String(Math.floor(seconds%60)).padStart(2,"0");
+}
+function placeholderCover() {
+  return "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500";
+}
+
+/* MUSIC PLAYER */
+const audio = document.getElementById("audio");
+let playlist = [];
+let currentIndex = 0;
+let shuffle = false;
+let repeat = false;
+let previewTimer = null;
+let previewEnd = 0;
+
+function setPlaylist(songs) {
+  playlist = songs;
+}
+function playSong(index) {
+  if (!playlist.length) {
+    alert("No songs available yet.");
+    return;
+  }
+  currentIndex = (index + playlist.length) % playlist.length;
+  const song = playlist[currentIndex];
+  const src = safeURL(song.file);
+  if (!src) {
+    alert("This song does not have a valid audio URL.");
+    return;
+  }
+
+  clearInterval(previewTimer);
+  previewEnd = 0;
+
+  audio.src = src;
+  document.getElementById("playerTitle").textContent = song.title || "Unknown Song";
+  document.getElementById("playerArtist").textContent = song.artist || "DJ NetH";
+  document.getElementById("playerCover").src = safeURL(song.cover) || placeholderCover();
+  audio.play().then(() => {
+    document.getElementById("playBtn").textContent = "Ⅱ";
+  }).catch(() => alert("Audio could not be played. Check the audio URL."));
+}
+function playPreview(item) {
+  const src = safeURL(item.preview);
+  if (!src) {
+    alert("No valid preview audio URL has been added.");
+    return;
+  }
+  clearInterval(previewTimer);
+  audio.src = src;
+  previewEnd = 30;
+  document.getElementById("playerTitle").textContent = item.title + " - Preview";
+  document.getElementById("playerArtist").textContent = "DJ NetH Premium";
+  document.getElementById("playerCover").src = safeURL(item.cover) || placeholderCover();
+  audio.play().then(() => {
+    document.getElementById("playBtn").textContent = "Ⅱ";
+    previewTimer = setInterval(() => {
+      if (audio.currentTime >= 30) {
+        audio.pause();
+        audio.currentTime = 0;
+        clearInterval(previewTimer);
+        document.getElementById("playBtn").textContent = "▶";
+      }
+    }, 250);
+  }).catch(() => alert("Preview could not be played."));
+}
+document.getElementById("playBtn").onclick = () => {
+  if (!audio.src) {
+    if (playlist.length) playSong(currentIndex);
+    else alert("Choose a song first.");
+    return;
+  }
+  if (audio.paused) {
+    audio.play();
+    document.getElementById("playBtn").textContent = "Ⅱ";
+  } else {
+    audio.pause();
+    document.getElementById("playBtn").textContent = "▶";
+  }
+};
+document.getElementById("prevBtn").onclick = () => {
+  if (audio.currentTime > 3) audio.currentTime = 0;
+  else playSong(currentIndex - 1);
+};
+document.getElementById("nextBtn").onclick = () => {
+  if (!playlist.length) return;
+  let next = currentIndex + 1;
+  if (shuffle && playlist.length > 1) {
+    next = Math.floor(Math.random() * playlist.length);
+    if (next === currentIndex) next = (next + 1) % playlist.length;
+  }
+  if (next >= playlist.length) next = repeat ? 0 : playlist.length - 1;
+  playSong(next);
+};
+document.getElementById("shuffleBtn").onclick = e => {
+  shuffle = !shuffle;
+  e.currentTarget.style.opacity = shuffle ? "1" : ".5";
+};
+document.getElementById("repeatBtn").onclick = e => {
+  repeat = !repeat;
+  e.currentTarget.style.opacity = repeat ? "1" : ".5";
+};
+document.getElementById("volume").oninput = e => audio.volume = Number(e.target.value);
+document.getElementById("progress").oninput = e => {
+  if (Number.isFinite(audio.duration)) audio.currentTime = audio.duration * Number(e.target.value) / 100;
+};
+audio.volume = .8;
+audio.ontimeupdate = () => {
+  document.getElementById("currentTime").textContent = formatTime(audio.currentTime);
+  document.getElementById("duration").textContent = formatTime(audio.duration);
+  if (Number.isFinite(audio.duration)) {
+    document.getElementById("progress").value = audio.currentTime / audio.duration * 100;
+  }
+};
+audio.onended = () => {
+  clearInterval(previewTimer);
+  if (previewEnd) {
+    previewEnd = 0;
+    document.getElementById("playBtn").textContent = "▶";
+    return;
+  }
+  if (currentIndex < playlist.length - 1 || repeat) {
+    document.getElementById("nextBtn").click();
+  } else {
+    document.getElementById("playBtn").textContent = "▶";
+  }
+};
+
+/* RENDER FREE SONGS */
+let activeCategory = "All";
+
+function renderSongs() {
+  const search = (document.getElementById("songSearch").value || "").toLowerCase();
+  const filtered = data.songs.filter(song =>
+    (activeCategory === "All" || song.category === activeCategory) &&
+    (String(song.title).toLowerCase().includes(search) ||
+     String(song.artist).toLowerCase().includes(search))
+  );
+
+  const grid = document.getElementById("songGrid");
+  if (!filtered.length) {
+    grid.innerHTML = '<div class="empty">🎵 No songs found. Add songs from the Admin Panel.</div>';
+    setPlaylist(data.songs);
+    return;
+  }
+
+  grid.innerHTML = filtered.map(song => {
+    const index = data.songs.indexOf(song);
+    return `<article class="card">
+      <div class="card-image"><img src="${escapeHTML(safeURL(song.cover) || placeholderCover())}" alt="${escapeHTML(song.title)}" loading="lazy"></div>
+      <div class="card-body">
+       <span class="badge">${escapeHTML(song.category || "Music")}</span>
+       <h3>${escapeHTML(song.title)}</h3>
+       <p>${escapeHTML(song.artist || "DJ NetH")}</p>
+       <div class="card-actions">
+        <button class="btn btn-primary" onclick="playSong(${index})">▶ Play</button>
+        <button class="btn btn-secondary" onclick="downloadSong(${index})">↓ Download</button>
+       </div>
+      </div>
+    </article>`;
+  }).join("");
+  setPlaylist(data.songs);
+}
+document.getElementById("songSearch").addEventListener("input", renderSongs);
+document.querySelectorAll("#songFilters button").forEach(button => {
+  button.onclick = () => {
+    document.querySelectorAll("#songFilters button").forEach(b => b.classList.remove("active"));
+    button.classList.add("active");
+    activeCategory = button.dataset.category;
+    renderSongs();
+  };
+});
+function downloadSong(index) {
+  const song = data.songs[index];
+  const url = safeURL(song.file);
+  if (!url) return alert("No valid audio URL.");
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = (song.title || "DJ-NetH-Song") + ".mp3";
+  link.target = "_blank";
+  link.rel = "noopener";
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+}
+
+/* PREMIUM */
+function buyPremium(title) {
+  const message = "Hello DJ NetH! I would like to purchase: " + title + ". Please send me the price and payment details.";
+  window.open("https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(message), "_blank", "noopener");
+}
+function renderPremium() {
+  const grid = document.getElementById("premiumGrid");
+  if (!data.premium.length) {
+    grid.innerHTML = '<div class="empty">👑 Premium collections will be added soon.</div>';
+    return;
+  }
+  grid.innerHTML = data.premium.map((item,index) => `
+    <article class="card">
+      <div class="card-image"><img src="${escapeHTML(safeURL(item.cover) || placeholderCover())}" alt="${escapeHTML(item.title)}" loading="lazy"><span class="badge" style="position:absolute;top:12px;left:12px">PREMIUM</span></div>
+      <div class="card-body">
+       <h3>${escapeHTML(item.title)}</h3>
+       <p>DJ NetH Exclusive Collection</p>
+       <p><strong>${escapeHTML(item.price || "Contact for Price")}</strong></p>
+       <div class="card-actions">
+        <button class="btn btn-secondary" onclick="playPreview(data.premium[${index}])">▶ Preview</button>
+        <button class="btn btn-primary" onclick="buyPremium('${escapeHTML(item.title).replace(/'/g,"&#39;")}')">Buy Now</button>
+       </div>
+      </div>
+    </article>`).join("");
+}
+
+/* YOUTUBE VIDEO */
+function getYoutubeID(value) {
+  const text = String(value || "").trim();
+  if (/^[a-zA-Z0-9_-]{11}$/.test(text)) return text;
+  try {
+    const url = new URL(text);
+    if (url.hostname.includes("youtu.be")) return url.pathname.slice(1).split("/")[0];
+    if (url.searchParams.get("v")) return url.searchParams.get("v");
+    const parts = url.pathname.split("/");
+    const embedIndex = parts.indexOf("embed");
+    if (embedIndex >= 0) return parts[embedIndex + 1];
+  } catch {}
+  return "";
+}
+function renderVideos() {
+  const search = (document.getElementById("videoSearch").value || "").toLowerCase();
+  const list = data.videos.filter(v => v.title.toLowerCase().includes(search));
+  document.getElementById("videoGrid").innerHTML = list.length ? list.map(v => {
+    const id = getYoutubeID(v.url);
+    if (!id) return "";
+    return `<article class="card">
+      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}" title="${escapeHTML(v.title)}" loading="lazy" allowfullscreen></iframe></div>
+      <div class="card-body"><h3>${escapeHTML(v.title)}</h3><p>DJ NetH Video</p></div>
+    </article>`;
+  }).join("") : '<div class="empty">▶ No videos added yet.</div>';
+}
+document.getElementById("videoSearch").addEventListener("input", renderVideos);
+
+/* GALLERY */
+function renderGallery() {
+  const grid = document.getElementById("galleryGrid");
+  grid.innerHTML = data.gallery.length ? data.gallery.map(item =>
+    `<img src="${escapeHTML(safeURL(item.url) || placeholderCover())}" alt="${escapeHTML(item.title || "DJ NetH Gallery")}" loading="lazy">`
+  ).join("") : '<div class="empty">📸 Gallery images will be added soon.</div>';
+}
+
+/* BOOKING */
+document.getElementById("bookingForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const form = new FormData(e.currentTarget);
+  const message = `🎧 DJ NETH BOOKING REQUEST
+
+Name: ${form.get("name")}
+Phone: ${form.get("phone")}
+Location: ${form.get("location")}
+Event: ${form.get("event")}
+Date: ${form.get("date")}
+Details: ${form.get("message") || "None"}`;
+  window.open("https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(message), "_blank", "noopener");
+});
+
+/* ADMIN LOGIN */
+document.getElementById("loginForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const username = document.getElementById("adminUser").value;
+  const password = document.getElementById("adminPass").value;
+  if (username === CONFIG.adminUsername && password === CONFIG.adminPassword) {
+    sessionStorage.setItem("djNethAdmin","yes");
+    showPage("admin");
+    renderAdminItems();
+  } else {
+    alert("Incorrect username or password.");
+  }
+});
+document.getElementById("logoutBtn").onclick = () => {
+  sessionStorage.removeItem("djNethAdmin");
+  showPage("home");
+};
+function adminTab(id) {
+  document.querySelectorAll(".admin-tab").forEach(tab => tab.classList.add("hidden"));
+  document.getElementById(id).classList.remove("hidden");
+}
+
+/* ADMIN ADD FORMS */
+document.getElementById("addSongForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = new FormData(e.currentTarget);
+  data.songs.push({
+    title:f.get("title"),artist:f.get("artist"),category:f.get("category"),
+    file:f.get("file"),cover:f.get("cover")
+  });
+  saveData();e.currentTarget.reset();renderSongs();renderAdminItems();
+  alert("Song saved in this browser.");
+});
+document.getElementById("addPremiumForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = new FormData(e.currentTarget);
+  data.premium.push({title:f.get("title"),price:f.get("price"),preview:f.get("preview"),cover:f.get("cover")});
+  saveData();e.currentTarget.reset();renderPremium();renderAdminItems();
+  alert("Premium item saved in this browser.");
+});
+document.getElementById("addVideoForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = new FormData(e.currentTarget);
+  if (!getYoutubeID(f.get("url"))) return alert("Please enter a valid YouTube video URL or ID.");
+  data.videos.push({title:f.get("title"),url:f.get("url")});
+  saveData();e.currentTarget.reset();renderVideos();renderAdminItems();
+  alert("Video saved in this browser.");
+});
+document.getElementById("addGalleryForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = new FormData(e.currentTarget);
+  if (!safeURL(f.get("url"))) return alert("Please enter a valid image URL.");
+  data.gallery.push({url:f.get("url"),title:f.get("title")});
+  saveData();e.currentTarget.reset();renderGallery();renderAdminItems();
+  alert("Image saved in this browser.");
+});
+
+/* ADMIN MANAGE / DELETE */
+function renderAdminItems() {
+  const groups = [
+    ["Free Songs",data.songs,"songs"],
+    ["Premium",data.premium,"premium"],
+    ["Videos",data.videos,"videos"],
+    ["Gallery",data.gallery,"gallery"]
+  ];
+  document.getElementById("adminItems").innerHTML = groups.map(([label,items,type]) =>
+    `<h3>${label} (${items.length})</h3>` +
+    (items.length ? items.map((item,index) =>
+      `<div class="admin-item"><div><strong>${escapeHTML(item.title || label)}</strong><br><small>${escapeHTML(item.artist || item.url || "")}</small></div><button class="btn btn-danger btn-small" onclick="deleteItem('${type}',${index})">Delete</button></div>`
+    ).join("") : '<p class="muted">No items.</p>')
+  ).join("");
+}
+function deleteItem(type,index) {
+  if (!confirm("Delete this item?")) return;
+  data[type].splice(index,1);
+  saveData();renderAll();renderAdminItems();
+}
+
+/* EXPORT / IMPORT */
+function exportData() {
+  const blob = new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;a.download = "dj-neth-website-data.json";a.click();
+  URL.revokeObjectURL(url);
+}
+document.getElementById("importData").addEventListener("change", async e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  try {
+    const imported = JSON.parse(await file.text());
+    for (const key of ["songs","premium","videos","gallery"]) {
+      if (Array.isArray(imported[key])) data[key] = imported[key];
+    }
+    saveData();renderAll();renderAdminItems();
+    alert("Data imported successfully.");
+  } catch {
+    alert("Invalid JSON file.");
+  }
+  e.target.value = "";
+});
+
+/* RENDER ALL */
+function renderAll() {
+  renderSongs();
+  renderPremium();
+  renderVideos();
+  renderGallery();
+}
+document.getElementById("year").textContent = new Date().getFullYear();
+renderAll();
+
+/* START PAGE */
+const initialPage = location.hash.slice(1);
+if (initialPage && document.getElementById(initialPage)) {
+  showPage(initialPage);
+}
+</script>
 
 </body>
 </html>
-
