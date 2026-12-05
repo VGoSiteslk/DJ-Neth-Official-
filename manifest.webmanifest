@@ -1,1 +1,32 @@
 
+{
+  "id": "/",
+  "name": "DJ NetH - Remix Lights Sounds",
+  "short_name": "DJ NetH",
+  "description": "Official DJ NetH Music, Remixes, Videos and Entertainment Website.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080510",
+  "theme_color": "#090414",
+  "categories": [
+    "music",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
+
