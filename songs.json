@@ -1,1 +1,44 @@
 
+{
+  "website": "DJ NetH",
+  "version": "1.0.0",
+  "songs": [
+    {
+      "id": 1,
+      "title": "Sample Sinhala Remix",
+      "artist": "DJ NetH",
+      "category": "Sinhala Remix",
+      "cover": "assets/covers/song-1.jpg",
+      "file": "assets/songs/song-1.mp3",
+      "duration": "0:00",
+      "year": 2026,
+      "featured": true,
+      "download": true
+    },
+    {
+      "id": 2,
+      "title": "Sample Nonstop Mix",
+      "artist": "DJ NetH",
+      "category": "Nonstop",
+      "cover": "assets/covers/song-2.jpg",
+      "file": "assets/songs/song-2.mp3",
+      "duration": "0:00",
+      "year": 2026,
+      "featured": true,
+      "download": true
+    },
+    {
+      "id": 3,
+      "title": "Sample Party Remix",
+      "artist": "DJ NetH",
+      "category": "Party Remix",
+      "cover": "assets/covers/song-3.jpg",
+      "file": "assets/songs/song-3.mp3",
+      "duration": "0:00",
+      "year": 2026,
+      "featured": false,
+      "download": true
+    }
+  ]
+}
+
