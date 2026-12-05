@@ -1,1 +1,436 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Premium Music | DJ NetH</title>
+
+    <meta name="description" content="Discover exclusive premium Sinhala remixes, nonstop mixes and DJ NetH special music collections.">
+    <meta name="theme-color" content="#090414">
+
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- PAGE LOADER -->
+<div class="loader" id="loader">
+    <div class="loader-content">
+        <h2>DJ NetH</h2>
+        <p>Loading Premium Music...</p>
+    </div>
+</div>
+
+
+<!-- NAVIGATION -->
+<header class="site-header">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            DJ <span>NetH</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="songs.html">Songs</a>
+            <a href="premium.html" class="active">Premium</a>
+            <a href="videos.html">Videos</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="booking.html">Booking</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- PREMIUM HERO -->
+<section class="page-hero premium-hero">
+    <div class="container">
+
+        <span class="section-tag">EXCLUSIVE MUSIC COLLECTION</span>
+
+        <h1>PREMIUM <span>MUSIC</span></h1>
+
+        <p>
+            Experience exclusive remixes, special nonstop
+            collections and premium DJ entertainment.
+        </p>
+
+        <a href="#premiumLibrary" class="btn btn-primary">
+            Explore Premium
+        </a>
+
+    </div>
+</section>
+
+
+<!-- PREMIUM BENEFITS -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">WHY PREMIUM?</span>
+            <h2>Exclusive <span>Experience</span></h2>
+            <p>Discover something special with DJ NetH.</p>
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">🎧</div>
+                <h3>Exclusive Music</h3>
+                <p>Access special DJ NetH music collections.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔥</div>
+                <h3>Special Remixes</h3>
+                <p>Enjoy selected remixes and nonstop mixes.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Easy Access</h3>
+                <p>Request your favourite premium collections through WhatsApp.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PREMIUM LIBRARY -->
+<section class="section" id="premiumLibrary">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">DJ NETH EXCLUSIVE</span>
+            <h2>Premium <span>Collection</span></h2>
+            <p>Choose your favourite premium music.</p>
+        </div>
+
+
+        <div class="song-search-box">
+            <input
+                type="search"
+                id="premiumSearch"
+                placeholder="Search premium music..."
+                aria-label="Search premium music"
+            >
+        </div>
+
+
+        <div class="premium-grid" id="premiumGrid">
+
+            <!-- PREMIUM SONG 1 -->
+            <article class="premium-card song-card"
+                     data-title="Premium Sinhala Nonstop 01">
+
+                <div class="premium-cover">
+                    <img
+                        src="assets/covers/premium-1.jpg"
+                        alt="Premium Sinhala Nonstop"
+                        loading="lazy"
+                    >
+
+                    <span class="premium-badge">PREMIUM</span>
+                </div>
+
+                <div class="premium-card-content">
+
+                    <span class="section-tag">NONSTOP MIX</span>
+
+                    <h3>Premium Sinhala Nonstop 01</h3>
+
+                    <p>DJ NetH Exclusive Collection</p>
+
+                    <div class="premium-price">
+                        <strong>Contact for Price</strong>
+                    </div>
+
+                    <div class="premium-actions">
+
+                        <button
+                            class="btn btn-secondary"
+                            data-preview="assets/previews/premium-1.mp3"
+                            data-preview-title="Premium Sinhala Nonstop 01">
+                            ▶ Preview
+                        </button>
+
+                        <button
+                            class="btn btn-primary"
+                            data-premium-buy="Premium Sinhala Nonstop 01">
+                            Buy Now
+                        </button>
+
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- PREMIUM SONG 2 -->
+            <article class="premium-card song-card"
+                     data-title="Premium Party Remix 01">
+
+                <div class="premium-cover">
+                    <img
+                        src="assets/covers/premium-2.jpg"
+                        alt="Premium Party Remix"
+                        loading="lazy"
+                    >
+
+                    <span class="premium-badge">PREMIUM</span>
+                </div>
+
+                <div class="premium-card-content">
+
+                    <span class="section-tag">PARTY REMIX</span>
+
+                    <h3>Premium Party Remix 01</h3>
+
+                    <p>DJ NetH Exclusive Collection</p>
+
+                    <div class="premium-price">
+                        <strong>Contact for Price</strong>
+                    </div>
+
+                    <div class="premium-actions">
+
+                        <button
+                            class="btn btn-secondary"
+                            data-preview="assets/previews/premium-2.mp3"
+                            data-preview-title="Premium Party Remix 01">
+                            ▶ Preview
+                        </button>
+
+                        <button
+                            class="btn btn-primary"
+                            data-premium-buy="Premium Party Remix 01">
+                            Buy Now
+                        </button>
+
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- PREMIUM SONG 3 -->
+            <article class="premium-card song-card"
+                     data-title="Premium Sinhala Remix 01">
+
+                <div class="premium-cover">
+                    <img
+                        src="assets/covers/premium-3.jpg"
+                        alt="Premium Sinhala Remix"
+                        loading="lazy"
+                    >
+
+                    <span class="premium-badge">PREMIUM</span>
+                </div>
+
+                <div class="premium-card-content">
+
+                    <span class="section-tag">SINHALA REMIX</span>
+
+                    <h3>Premium Sinhala Remix 01</h3>
+
+                    <p>DJ NetH Exclusive Collection</p>
+
+                    <div class="premium-price">
+                        <strong>Contact for Price</strong>
+                    </div>
+
+                    <div class="premium-actions">
+
+                        <button
+                            class="btn btn-secondary"
+                            data-preview="assets/previews/premium-3.mp3"
+                            data-preview-title="Premium Sinhala Remix 01">
+                            ▶ Preview
+                        </button>
+
+                        <button
+                            class="btn btn-primary"
+                            data-premium-buy="Premium Sinhala Remix 01">
+                            Buy Now
+                        </button>
+
+                    </div>
+
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PURCHASE INFORMATION -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="community-card">
+
+            <div class="community-icon">👑</div>
+
+            <span class="section-tag">PREMIUM PURCHASE</span>
+
+            <h2>Get Your <span>Premium Music</span></h2>
+
+            <p>
+                Select a collection and contact DJ NetH through
+                WhatsApp for pricing, payment details and delivery.
+            </p>
+
+            <a
+                href="https://wa.me/94765495574?text=Hello%20DJ%20NetH!%20I%20need%20information%20about%20Premium%20Music."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary">
+                Contact on WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHATSAPP GROUP -->
+<section class="section">
+    <div class="container">
+
+        <div class="community-card">
+
+            <div class="community-icon">💬</div>
+
+            <h2>Join Our <span>Community</span></h2>
+
+            <p>Join the official DJ NetH WhatsApp group.</p>
+
+            <a
+                href="https://chat.whatsapp.com/DlmB5A4SMNpK8CjT95EEz2?s=cl&p=a&iam=2"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary">
+                Join WhatsApp Group
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="container">
+
+        <div class="footer-brand">
+            <h2>DJ <span>NetH</span></h2>
+            <p>Remix - Lights - Sounds</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="songs.html">Songs</a>
+            <a href="premium.html">Premium</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © <span data-current-year>2026</span> DJ NetH.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP -->
+<a
+    href="https://wa.me/94765495574"
+    class="floating-whatsapp"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contact DJ NetH on WhatsApp">
+    ☎
+</a>
+
+
+<!-- STICKY PLAYER -->
+<div class="sticky-player">
+
+    <div class="player-song-info">
+        <img
+            id="miniCover"
+            src="assets/covers/song-1.jpg"
+            alt="Song Cover"
+        >
+
+        <div>
+            <strong id="miniTitle">DJ NetH Music</strong>
+            <span id="miniArtist">Select a song</span>
+        </div>
+    </div>
+
+    <div class="player-controls">
+
+        <button id="miniPrevious" aria-label="Previous song">⏮</button>
+
+        <button id="miniPlay" aria-label="Play or pause">▶</button>
+
+        <button id="miniNext" aria-label="Next song">⏭</button>
+
+    </div>
+
+    <div class="player-progress">
+        <span id="miniCurrentTime">0:00</span>
+
+        <input
+            type="range"
+            id="miniProgress"
+            min="0"
+            max="100"
+            value="0"
+            aria-label="Song progress"
+        >
+
+        <span id="miniDuration">0:00</span>
+    </div>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
